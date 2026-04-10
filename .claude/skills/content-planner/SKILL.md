@@ -1,6 +1,6 @@
 ---
 name: content-planner
-description: Plan sequenced micro-content collections for DevRel/DevEd teams tied to product releases, events, and features. Use when planning a content sprint, launch campaign, or maintenance roadmap.
+description: Plan sequenced content collections for DevRel and DevEd teams tied to product releases and events. Use when planning a content sprint, launch campaign, or maintenance roadmap.
 allowed-tools: Read WebFetch
 ---
 
